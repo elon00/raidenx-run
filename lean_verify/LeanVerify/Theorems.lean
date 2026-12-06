@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms raidenx_run_reentrancy_blocked
+#print axioms raidenx_run_underpaid_rejected
+#print axioms raidenx_run_zero_owner_rejected
+#print axioms raidenx_run_mint_preserves_cap
+#print axioms raidenx_run_mint_conserves_supply_diff
+end LeanVerify
